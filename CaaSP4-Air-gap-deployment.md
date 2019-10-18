@@ -1,7 +1,7 @@
 # CaaSP4 Air-gap deployment
 
 ## After you finish this, You will have your own systems as the following picture.
-![Demo](https://filr.microfocus.com/ssf/s/readFile/share/162943/1415715764320853899/publicLink/2019-10-18_145925.jpg)
+![Demo](https://github.com/thankthank/image/blob/master/2019-10-18_145925.jpg)
 
 ## Requirements
 * Hardware(VM or baremetal)
