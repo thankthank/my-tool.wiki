@@ -141,11 +141,7 @@ CEPH_MONITOR_IP_PORT2="192.168.37.77:$CEPH_PORT"
   * Run the functions of the script one by one. 
     * Open the script with `vim /usr/bin/cm-scp_caasp_deployment`
     * After the comment “## Here to run”, you can find commented functions as follows.
-    * Save it. and run the script as follows.
-      * `#cm-scp_scp_caasp`
-    * If the script ask question, answer y and keep running it.
-
- ```
+```
 ## Do not Remove Below '## Here to run'. This will be used for target setting
 ## Here to run
 
