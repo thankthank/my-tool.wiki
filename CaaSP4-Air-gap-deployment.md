@@ -190,5 +190,10 @@ EtcHosts_on_All
   * * Keep doing this process for each functions. The script will stop at each command where it will run, so you will be able to know what you are running.
 
 ## Demo
-This demo starts from the function, Initialize_the_cluster_on_Management.
+* This demo starts from the function, Initialize_the_cluster_on_Management.
+* Demo screen has two panels. The first one(upper panel) is showing the script by `vim /usr/bin/cm-scp_caasp_deployment`.\
+The second one is showing command line where actually we will run the script.\
+\
+Demo Link! : https://asciinema.org/a/275234
+
  
