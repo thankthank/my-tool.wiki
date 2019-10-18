@@ -15,7 +15,7 @@ You need a SUSE Enterprise storage for k8s storageclass(dynamic storage provisio
 
 
 ## Download package , charts and images.
-You can request SUSE APAC team, we will give you the tar file which include all repositories, container image and helm chart for CaaSP4 and all above deployments. This is a 13GB file.
+You can request SUSE APAC team, we will give you the tar file which include all repositories, container image and helm chart for CaaSP4 and all deployments above. This is a 13GB file.
 
 ## Deploy Basic setup for Air-gap deployment.
 * OS installation
