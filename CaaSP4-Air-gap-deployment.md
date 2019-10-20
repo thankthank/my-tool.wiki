@@ -84,7 +84,7 @@ Done
 ## Deploy a local registry, a helm local chart repo and CaaSP4 
 You will run [**the script**](https://github.com/thankthank/my-tool/blob/master/cm-scp_caasp_deployment), /root/local_repo/my-tool/cm-scp_caasp_deployment, to deploy CaaSP4 as follows.
   * Copy scripts into /usr/bin
-    * `#cp /root/local_repo/my-tool/cm-* /usr/bin`  
+    * `#cp /root/local_repo/my-tool/cm-* /usr/bin/`  
   * Open the script and configure global values.
     * `#zypper --non-interactive in vim`
     * `#vim /root/local_repo/my-tool/cm-scp_caasp_deployment`
