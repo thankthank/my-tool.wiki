@@ -44,7 +44,7 @@ If the script ask question, answer yes.
 * Register repositories on master and worker nodes
   * Copy /root/local_repo/register_client.sh and created_repo_list on the management node to master and worker nodes at /root directory as the following command.
     * On Management node
-      * `for i in <master1 ipaddress> <master2 ipaddress> <master3 ip address> <worker1 ip address> <worker 2 ip address> <worker3 ipaddress>;do scp /root/local_repo/register_client.sh /root/local_repo/created_repo_list $i:/root/`
+      * `for i in <master1 ipaddress> <master2 ipaddress> <master3 ip address> <worker1 ip address> <worker 2 ip address> <worker3 ipaddress>;do scp /root/local_repo/register_client.sh /root/local_repo/created_repo_list $i:/root/; done;`
   * On master and  worker node, run the command below to register repositories. 
     * `#/root/register_client.sh <management node ip address>`
 * Configure hostlist file for automation
