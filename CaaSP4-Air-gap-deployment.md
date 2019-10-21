@@ -64,7 +64,7 @@ If the script ask question, answer yes.
 192.168.37.71
 ```
   * Check with the command below if automation setup configured well.\
-the command will be run in each host in the /root/hostlist
+the command will be run on each host in the /root/hostlist
 ```
 # cm- hostname
 ##########################
