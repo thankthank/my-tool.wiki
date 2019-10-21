@@ -87,7 +87,7 @@ You will run [**the script**](https://github.com/thankthank/my-tool/blob/master/
     * `#cp /root/local_repo/my-tool/cm-* /usr/bin/`  
   * Open the script and configure global values.
     * `#zypper --non-interactive in vim`
-    * `#vim /root/local_repo/my-tool/cm-scp_caasp_deployment`
+    * `#vim /usr/bin/cm-scp_caasp_deployment`
     * Change global values and save the script.
     * The List of global value example below you need to change in the script. You also want to check comments for each value. 
 ```
