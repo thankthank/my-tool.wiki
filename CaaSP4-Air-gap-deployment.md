@@ -181,7 +181,7 @@ EtcHosts_on_All
 ```
 
   * * Save it. and run the script as follows.
-      * `#cm-scp_scp_caasp`
+      * `#cm-scp_caasp_deployment`
       * If the script ask question, answer y and keep running it.
   * * Keep doing this process for each functions. The script will stop at each command where it will run, so you will be able to know what you are running.
 
