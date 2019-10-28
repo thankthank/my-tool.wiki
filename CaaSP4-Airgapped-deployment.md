@@ -1,4 +1,4 @@
-# CaaSP4 Air-gap deployment
+# CaaSP4 Airgapped deployment
 
 ## After you finish this, You will have your own systems as the following picture.
 ![Demo](https://github.com/thankthank/image/blob/master/2019-10-20_124852.jpg)
@@ -17,7 +17,7 @@ You need a SUSE Enterprise storage for k8s storageclass(dynamic storage provisio
 ## Download package , charts and images.
 You can request SUSE APAC team, we will give you the tar file which include all repositories, container image and helm chart for CaaSP4 and all deployments above. This is a 13GB file.
 
-## Deploy Basic setup for Air-gap deployment.
+## Deploy Basic setup for Airgapped deployment.
 * OS installation
   * deploy OS only with the first SLES 15 SP1 DVD for management, master and worker nodes. No second DVD is needed.
     * No SWAP partition, no kdump and no firewall configuration. Other than that everything will go with default configuration.
