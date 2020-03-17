@@ -175,8 +175,8 @@ CEPH_MONITOR_IP_PORT2="192.168.37.77:$CEPH_PORT"
 The second one is showing the pod deployment status.
 * NOTE : This demo ran on 32G memory host machine. Because of lack of memory, the management turned off during deployment. I turned off one of master nodes and turn on the management node and proceeded the rest of deployment procedure.   
 * Demo 
-  * Part 1 : https://asciinema.org/a/275234
-  * Part 2 : https://asciinema.org/a/310924
+  * Part 1 : https://asciinema.org/a/310924
+  * Part 2 : https://asciinema.org/a/310925
     * This play start after 32 mininutes. Move forward to 00:32:00 and start the play.
 
  
