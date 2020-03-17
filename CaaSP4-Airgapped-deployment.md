@@ -56,8 +56,7 @@ MGMT_IP="192.168.37.71"
 MASTER_IP=(192.168.37.23 192.168.37.24 192.168.37.25)
 WORKER_IP=(192.168.37.26 192.168.37.27 192.168.37.28)
 
-## Network configuration variables. Hostnames you want to configure on target nodes. Even if you already configured hostname, put the configured hostnames here and skip the hostna
-me configuration function.
+## Network configuration variables. Hostnames you want to configure on target nodes. Even if you already configured hostname, put the configured hostnames here and skip the hostname configuration function.
 MGMT="caasp-lb"
 DOMAIN="example.com" # DOMAIN name for this lab.
 MGMT_FQDN="$MGMT.$DOMAIN" #This is also FQDN of registry
