@@ -161,6 +161,9 @@ CEPH_MONITOR_IP_PORT2="192.168.37.77:$CEPH_PORT"
 
 * Keep doing this process for each functions. The script will stop at each command where it will run, so you will be able to know what you are running.
 * Screen shots
+  * Kubectl get node
+![demo](https://github.com/thankthank/image/blob/master/2020-03-17_155159.jpg)
+    * NOTE : I turned off one of mater nodes intentionally.
   * k8s dashboard
 ![demo](https://github.com/thankthank/image/blob/master/dashboard.png)
   * Grafana
