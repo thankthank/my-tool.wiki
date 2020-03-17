@@ -15,7 +15,7 @@ This is not mandatory. If you don't have SES, you can skip Ceph Storage Class, G
 
 
 ## Download package , charts and images.
-You will need a big tar.gz(18GB) file and a deployment script which include all repositories, container image and helm chart for CaaSP4 and all deployments above. 
+You will need big tar files(total size about 17GB) and a deployment script which include all repositories, container images and helm charts for all deployments above. 
 
 ## Basic OS deployment for all nodes
 * OS installation
@@ -29,8 +29,10 @@ If IP address is configured by DHCP, you can skip this. If not, Run the command 
     * `ip addr add <ip address of the node>/24 brd +`
 
 
-## Deploy local package repositories and deployment script on the management server.
-* Locate the tar.gz file and the deployment script in a directory on the management server.
+## Deploy local package repositories and the deployment script on the management server.
+* Locate the tar files and the deployment script in a directory on the management server.
+* Move to the directory where you located files
+  * `cd <the directory name>`
 * Run the script in the directory.
   * `./cm-scp_caasp_deployment`
 ![Demo](https://github.com/thankthank/image/blob/master/deployment_script.png)
@@ -159,8 +161,11 @@ CEPH_MONITOR_IP_PORT2="192.168.37.77:$CEPH_PORT"
 .
 ```
 
-* Keep doing this process for each functions. The script will stop at each command where it will run, so you will be able to know what you are running.
-* Screen shots
+* Keep doing this process for each functions. The script will stop at each command where it will run, so you will be able to know what you are running.\
+![demo](https://github.com/thankthank/image/blob/master/cmd.png)
+
+
+## Result screen shots
   * Kubectl get node
 ![demo](https://github.com/thankthank/image/blob/master/2020-03-17_155159.jpg)
     * NOTE : I turned off one of mater nodes intentionally.
