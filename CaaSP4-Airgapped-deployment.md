@@ -93,6 +93,14 @@ CEPH_MONITOR_IP_PORT2="192.168.37.77:$CEPH_PORT"
     * :!cm-scp_caasp_deployment
   * NOTE : Any lines with two hash mark, "##", are for description, not functions. 
 ```
+## Here to run
+## SCP_RUN Framework Ends    ##
+
+######################
+## USER jobs Begins ##
+######################
+
+
 ## Run the function below when ssh access with key is not implemented.
 ## If you want to use different public/private keys you can locate the keys in $froLOCAL_REPO_DIR/keys before runnig the function below..
 #TempSshAccessForDeployment_on_All
@@ -162,7 +170,7 @@ CEPH_MONITOR_IP_PORT2="192.168.37.77:$CEPH_PORT"
 
 
 ## Demo
-* This demo starts from "Deploy local package repositories and deployment script on the management server" part.
+* This demo starts right after basic OS deployment.
 * Demo screen has two panels. The first one(upper panel) is showing the script by `vim /usr/bin/cm-scp_caasp_deployment`.\
 The second one is showing the pod deployment status.
 * NOTE : This demo ran on 32G memory host machine. Because of lack of memory, the management turned off during deployment. I turned off one of master nodes and turn on the management node and proceeded the rest of deployment procedure.   
