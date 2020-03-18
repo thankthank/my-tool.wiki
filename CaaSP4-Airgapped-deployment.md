@@ -1,7 +1,7 @@
 # CaaSP 4.1 Airgapped deployment
 
 ## After you finish this, You will have your own systems as the following picture.
-![Demo](https://github.com/thankthank/image/blob/master/2020-03-17_152352.jpg)
+![Demo](https://github.com/thankthank/image/blob/master/2020-03-18_093034.jpg)
 
 ## Requirements
 * Hardware(VM or baremetal)
