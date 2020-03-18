@@ -184,6 +184,6 @@ The second one is showing the pod deployment status.
 * Demo 
   * Part 1 : https://asciinema.org/a/310924
   * Part 2 : https://asciinema.org/a/310925
-    * This play start after 32 mininutes. Move forward to 00:32:00 and start the play.
+    * This video starts after 32 mininutes. Move forward to 00:32:00 and starts the video.
 
  
