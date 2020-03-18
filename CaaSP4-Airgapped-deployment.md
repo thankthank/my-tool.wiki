@@ -19,9 +19,10 @@ You will need big tar files(total size about 17GB) and a deployment script which
 
 ## Basic OS deployment for all nodes
 * OS installation
-  * deploy OS only with the first SLES 15 SP1 DVD for management, master and worker nodes. No second DVD is needed.
-    * No SWAP partition, no kdump and no firewall configuration. Other than that everything will go with default 
-    * Follow [**the CaaSP OS installation guide link**](https://documentation.suse.com/suse-caasp/4/single-html/caasp-configurationdeployment/#_suse_linux_enterprise_server_installation) to install OS.
+  * Deploy OS only with the first SLE 15 SP1 unified installer DVD for management, master and worker nodes. No second DVD is needed.
+    * Choose SUSE Linux Enterprise Server 15 SP1 in the OS deployment option.\
+![demo](https://github.com/thankthank/image/blob/master/OSdeployment.png)
+    * No SWAP partition, no kdump and no firewall configuration. Other than those everything will go with default 
   * If you deployed OS on hypervisor, you can deploy one OS and clone it many times.
 
 * Configure just IP address and subnet mask for each node.\
