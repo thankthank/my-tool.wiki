@@ -63,7 +63,7 @@ MGMT_FQDN="$MGMT.$DOMAIN" #This is also FQDN of registry
 MASTER=(caasp-master1 caasp-master2 caasp-master3)
 WORKER=(caasp-worker1 caasp-worker2 caasp-worker3)
 
-## Functionis Configuration variables : Variables which are used by functions
+## Function Configuration variables : Variables which are used by functions
 DNS_SERVER="168.126.63.1"
 GATEWAY="192.168.37.254"
 NTP_CLIENT_NET="192.168.0.0/16"
